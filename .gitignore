@@ -1,0 +1,92 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =========================
+# Jupyter Notebooks
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Dataset
+# =========================
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# =========================
+# Model checkpoints
+# =========================
+artifacts/adapters/*
+artifacts/checkpoints/
+artifacts/models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Keep artifact directories
+!artifacts/adapters/lora/.gitkeep
+!artifacts/adapters/qlora/.gitkeep
+
+# =========================
+# Training & experiments
+# =========================
+runs/
+logs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/
+*.log
+
+# =========================
+# Evaluation outputs
+# =========================
+artifacts/evaluation/*
+artifacts/benchmarks/*
+!artifacts/evaluation/.gitkeep
+!artifacts/benchmarks/.gitkeep
+
+# =========================
+# Cache
+# =========================
+.cache/
+.cache/huggingface/
+.cache/torch/
+.cache/pip/
+*.tmp
+
+# =========================
+# IDE & OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
