@@ -1,0 +1,24 @@
+
+# Evaluation dataset
+split: "test"
+num_samples: 100
+batch_size: 1
+
+# Automatic metrics
+metrics:
+  - "bleu"
+  - "rouge"
+  - "bertscore"
+
+# Generation during evaluation
+max_new_tokens: 128
+do_sample: false
+
+# Human evaluation
+human_evaluation_samples: 20
+
+# Hallucination analysis
+enable_hallucination_analysis: true
+
+# Output
+output_dir: "artifacts/evaluation"

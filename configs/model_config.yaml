@@ -1,0 +1,18 @@
+
+# Hugging Face model identifier
+model_id: "Qwen/Qwen2.5-1.5B-Instruct"
+
+# Tokenizer
+tokenizer_id: "Qwen/Qwen2.5-1.5B-Instruct"
+trust_remote_code: false
+
+# Model loading
+torch_dtype: "auto"
+device_map: "auto"
+
+# Architecture and memory
+use_cache: true
+max_seq_length: 512
+
+# Tokenizer behavior
+padding_side: "right"

@@ -1,0 +1,25 @@
+
+# Dataset source
+dataset_id: "bitext/Bitext-customer-support-llm-chatbot-training-dataset"
+
+# Local storage
+raw_dir: "data/raw/bitext"
+interim_dir: "data/interim"
+processed_dir: "data/processed"
+
+# Dataset splitting
+train_ratio: 0.80
+validation_ratio: 0.10
+test_ratio: 0.10
+
+# Reproducibility
+seed: 42
+
+# Data processing
+remove_duplicates: true
+handle_missing_values: true
+normalize_whitespace: true
+
+# Tokenization
+max_seq_length: 512
+truncation: true

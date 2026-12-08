@@ -1,0 +1,39 @@
+
+# Training duration
+num_train_epochs: 2
+
+# Batch configuration
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+
+# Optimization
+learning_rate: 0.0002
+weight_decay: 0.01
+warmup_ratio: 0.03
+lr_scheduler_type: "cosine"
+optim: "adamw_torch"
+
+# Training stability
+max_grad_norm: 0.3
+gradient_checkpointing: true
+
+# Precision
+fp16: true
+bf16: false
+
+# Evaluation and checkpointing
+eval_strategy: "epoch"
+save_strategy: "epoch"
+logging_steps: 10
+save_total_limit: 2
+
+# Reproducibility
+seed: 42
+
+# Output
+output_dir: "artifacts/checkpoints"
+logging_dir: "artifacts/logs"
+
+# Experiment tracking
+report_to: "none"
