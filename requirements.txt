@@ -1,0 +1,72 @@
+# basic requirements
+# # DL
+torch
+transformers
+accelerate
+safetensors
+
+# # Hugging Face
+datasets
+huggingface_hub
+tokenizers
+
+## Fine tuning
+peft
+trl
+bitsandbytes
+
+## Data processing
+
+pandas
+numpy
+scikit-learn
+pyarrow
+
+## Evaluation
+evaluate
+sacrebleu
+rouge-score
+bert-score
+
+## Visualization
+matplotlib
+seaborn
+
+## Configuration
+
+pyyaml
+python-dotenv
+
+## Utilities
+
+tqdm
+psutil
+
+### Inference requirements
+
+
+vllm
+fastapi
+uvicorn[standard]
+pydantic
+requests
+
+
+### dev requirements
+jupyter
+ipykernel
+
+## Testing
+
+pytest
+pytest-cov
+
+## Code quality
+
+ruff
+black
+isort
+
+
+## Application
+streamlit
