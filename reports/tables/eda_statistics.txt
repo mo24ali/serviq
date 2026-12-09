@@ -1,0 +1,71 @@
+DATASET SIZE
+(26872, 5)
+
+DATA QUALITY
+             Missing Values  Empty Strings  Missing (%)
+flags                     0              0          0.0
+instruction               0              0          0.0
+category                  0              0          0.0
+intent                    0              0          0.0
+response                  0              0          0.0
+
+CATEGORY DISTRIBUTION
+              Count  Percentage
+category                       
+ACCOUNT        5986       22.28
+ORDER          3988       14.84
+REFUND         2992       11.13
+INVOICE        1999        7.44
+CONTACT        1999        7.44
+PAYMENT        1998        7.44
+FEEDBACK       1997        7.43
+DELIVERY       1994        7.42
+SHIPPING       1970        7.33
+SUBSCRIPTION    999        3.72
+CANCEL          950        3.54
+
+INTENT DISTRIBUTION
+intent
+check_invoice               1000
+complaint                   1000
+contact_customer_service    1000
+edit_account                1000
+switch_account              1000
+check_payment_methods        999
+contact_human_agent          999
+delivery_period              999
+get_invoice                  999
+newsletter_subscription      999
+payment_issue                999
+registration_problems        999
+cancel_order                 998
+place_order                  998
+track_refund                 998
+change_order                 997
+check_refund_policy          997
+create_account               997
+get_refund                   997
+review                       997
+set_up_shipping_address      997
+delete_account               995
+delivery_options             995
+recover_password             995
+track_order                  995
+change_shipping_address      973
+check_cancellation_fee       950
+
+DUPLICATE SUMMARY
+                                           Metric  Value
+0                                   Total records  26872
+1                            Exact duplicate rows      0
+2                             Unique instructions  24635
+3                Repeated instruction occurrences   2237
+4  Distinct instructions appearing multiple times    989
+5     Instructions with multiple unique responses    989
+
+TEXT LENGTH STATISTICS
+                     count    mean     std   min    25%    50%    75%     max
+instruction_chars  26872.0   46.89   10.90   6.0   40.0   48.0   55.0    92.0
+instruction_words  26872.0    8.69    2.61   1.0    7.0    9.0   11.0    16.0
+response_chars     26872.0  634.10  331.59  57.0  427.0  540.0  753.0  2472.0
+response_words     26872.0  104.79   52.97   9.0   72.0   90.0  124.0   402.0
