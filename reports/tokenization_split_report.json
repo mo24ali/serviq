@@ -1,0 +1,59 @@
+{
+    "project": "Serviq",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "source_dataset": "data/processed/bitext_conversations",
+    "processed_dataset": "data/processed/bitext_tokenized",
+    "processed_at_utc": "2026-12-10T14:13:07.664390+00:00",
+    "random_seed": 42,
+    "max_length": 576,
+    "truncation_enabled": false,
+    "truncation_policy": "No truncation. Sequences exceeding max_length are rejected for investigation.",
+    "split_ratios": {
+        "train": 0.8,
+        "validation": 0.1,
+        "test": 0.1
+    },
+    "splits": {
+        "train": {
+            "records": 21489,
+            "percentage": 80.0
+        },
+        "validation": {
+            "records": 2686,
+            "percentage": 10.0
+        },
+        "test": {
+            "records": 2686,
+            "percentage": 10.0
+        }
+    },
+    "token_length_statistics": {
+        "train": {
+            "records": 21489,
+            "minimum": 49,
+            "maximum": 521,
+            "mean": 166.96,
+            "median": 146.0
+        },
+        "validation": {
+            "records": 2686,
+            "minimum": 53,
+            "maximum": 502,
+            "mean": 163.23,
+            "median": 144.0
+        },
+        "test": {
+            "records": 2686,
+            "minimum": 54,
+            "maximum": 465,
+            "mean": 164.17,
+            "median": 145.0
+        }
+    },
+    "leakage_checks": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
+    "reproducibility_check": true
+}
