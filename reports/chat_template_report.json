@@ -1,0 +1,36 @@
+{
+    "project": "Serviq",
+    "dataset": "bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "processed_at_utc": "2026-12-10T10:22:39.022940+00:00",
+    "chat_template_applied": true,
+    "generation_prompt_added": false,
+    "special_tokens_validated": true,
+    "splits": {
+        "train": {
+            "records": 26861,
+            "columns": [
+                "flags",
+                "category",
+                "intent",
+                "messages",
+                "text"
+            ],
+            "sample_token_count": 2,
+            "sample_messages": [
+                {
+                    "role": "user",
+                    "content": "question about cancelling order {{Order Number}}"
+                },
+                {
+                    "role": "assistant",
+                    "content": "I've understood you have a question regarding canceling order {{Order Number}}, and I'm here to provide you with the information you need. Please go ahead and ask your question, and I'll do my best to assist you."
+                }
+            ],
+            "sample_rendered_text": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nquestion about cancelling order {{Order Number}}<|im_end|>\n<|im_start|>assistant\nI've understood you have a question regarding canceling order {{Order Number}}, and I'm here to provide you with the information you need. Please go ahead and ask your question, and I'll do my best to assist you.<|im_end|>\n",
+            "user_messages_per_example": 1,
+            "assistant_messages_per_example": 1,
+            "extra_assistant_response": false
+        }
+    }
+}

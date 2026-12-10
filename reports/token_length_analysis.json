@@ -1,0 +1,49 @@
+{
+    "project": "Serviq",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "dataset": "data/processed/bitext_conversations",
+    "analyzed_at_utc": "2026-12-10T10:32:57.020339+00:00",
+    "statistics": {
+        "records": 26861,
+        "minimum": 49,
+        "maximum": 521,
+        "mean": 166.31,
+        "median": 146.0,
+        "std": 66.45,
+        "percentiles": {
+            "90": 255.0,
+            "95": 297.0,
+            "97": 351.2000000000007,
+            "98": 374.0,
+            "99": 401.0
+        }
+    },
+    "candidate_max_lengths": {
+        "128": {
+            "exceeding_records": 18647,
+            "exceeding_percentage": 69.42
+        },
+        "256": {
+            "exceeding_records": 2633,
+            "exceeding_percentage": 9.8
+        },
+        "384": {
+            "exceeding_records": 426,
+            "exceeding_percentage": 1.59
+        },
+        "512": {
+            "exceeding_records": 1,
+            "exceeding_percentage": 0.0
+        },
+        "768": {
+            "exceeding_records": 0,
+            "exceeding_percentage": 0.0
+        },
+        "1024": {
+            "exceeding_records": 0,
+            "exceeding_percentage": 0.0
+        }
+    },
+    "max_length_decision": null,
+    "truncation_policy": null
+}
