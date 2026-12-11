@@ -1,0 +1,137 @@
+{
+    "metadata": {
+        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+        "architecture": "qwen2",
+        "precision": "torch.float16",
+        "device": "cuda:0",
+        "model_loading_time_seconds": 4.54,
+        "generation_config": {
+            "max_new_tokens": 256,
+            "temperature": 0.7,
+            "top_p": 0.9,
+            "do_sample": false
+        },
+        "number_of_test_cases": 11,
+        "decoding_strategy": "greedy",
+        "gpu_memory": {
+            "allocated_gb": 2.88,
+            "reserved_gb": 2.94,
+            "max_allocated_gb": 2.89
+        },
+        "average_latency_seconds": 1.849,
+        "minimum_latency_seconds": 0.563,
+        "maximum_latency_seconds": 4.137
+    },
+    "results": [
+        {
+            "id": "TC-001",
+            "category": "ACCOUNT",
+            "intent": "edit_account",
+            "question": "I have to edit my personal information, could you help me?",
+            "reference_response": "How delightful it is to embark on this transformative journey of editing the distinguished details within your esteemed personal information!I am honored and overjoyed to provide you with the necessary guidance and support to navigate through this empowering experience. Together, we will ensure that your personal information is updated accurately and securely. Please share the specific details you would like to modify, and I will gladly assist you every step of the way!",
+            "generated_response": "Of course! To assist you with editing your personal information, I'll need some specific details about what kind of information you're looking to change (e.g., name, address, email) and any other relevant details like account number or service provider. Could you please provide this information so we can proceed?",
+            "latency_seconds": 1.693,
+            "generated_words": 49
+        },
+        {
+            "id": "TC-002",
+            "category": "CANCEL",
+            "intent": "check_cancellation_fee",
+            "question": "can i check the withdrawal penalty",
+            "reference_response": "Certainly! You can access your account online and go to the \"Account Information\" section to view the withdrawal penalty details.",
+            "generated_response": "I'm sorry, but I don't have access to your account information or any specific financial details. Withdrawal penalties can vary depending on the type of service or product you're using (e.g., banking, credit card, insurance). To find out if there's a withdrawal penalty applicable to your situation, you should contact the company directly through their official channels. They will be able to provide you with accurate information based on your unique circumstances. If you need assistance contacting them, please let me know!",
+            "latency_seconds": 1.788,
+            "generated_words": 82
+        },
+        {
+            "id": "TC-003",
+            "category": "CONTACT",
+            "intent": "contact_human_agent",
+            "question": "i want assistance to talk to a person",
+            "reference_response": "Your input is valuable! I'm picking up that you are seeking assistance to talk to a person. Your desire to connect with a real person is acknowledged and respected. Our team of dedicated human agents is here to provide personalized support to address your concerns. Please bear with me for a brief moment while I connect you with a knowledgeable representative who will be able to assist you further. You're not alone in this journey; we are committed to being by your side every step of the way.",
+            "generated_response": "I'm here to help! How can I assist you today? Do you need someone to listen, advice on a specific issue, or just someone to chat with? Please provide more details so I can better understand your needs.",
+            "latency_seconds": 0.82,
+            "generated_words": 38
+        },
+        {
+            "id": "TC-004",
+            "category": "DELIVERY",
+            "intent": "delivery_period",
+            "question": "wanna see when my item is gonna arrive how could i do it",
+            "reference_response": "We appreciate your eagerness to track the arrival of your item. To provide you with the most accurate information about its delivery, could you please provide us with the {{Tracking Number}} or {{Order Number}}? With this information, we'll be able to assist you in checking the status and estimated arrival time of your item. Your patience is highly appreciated as we work together to get a clear understanding of your order's progress.",
+            "generated_response": "Hello! To check the estimated delivery date of your item, please follow these steps:\n\n1. Log in to your account on our website.\n2. Go to the \"My Orders\" section.\n3. Locate the specific order that needs tracking.\n4. Click on the order number to view more details.\n5. Look for an option labeled \"Tracking Information\" or similar.\n6. Enter your email address if prompted (optional) and click \"Track Order.\"\n7. You will receive an email with a link to track your package online.\n\nAlternatively, you can call our customer service team at 1-800-123-4567 and they can assist you with tracking your order directly over the phone.",
+            "latency_seconds": 2.638,
+            "generated_words": 107
+        },
+        {
+            "id": "TC-005",
+            "category": "FEEDBACK",
+            "intent": "review",
+            "question": "i do ont know how to send fucking feedback for a service",
+            "reference_response": "I'm conscious of the reality that you're unsure about how to send feedback for a service, and I'm here to help. Sending feedback is a valuable way to share your experiences and contribute to the improvement of our services. To send feedback, you can visit our website and navigate to the \"Contact Us\" or \"Feedback\" page. Alternatively, you can reach out to our customer support team either through the phone or live chat options available on our website. Our team will guide you through the process and ensure that your feedback reaches the relevant department. We appreciate your willingness to provide feedback and value your contribution to enhancing our services. Let me know if there's anything else I can assist you with.",
+            "generated_response": "I'm sorry to hear that you're having trouble sending feedback for your service. Here’s what you can try:\n\n1. **Check Your Account Settings**: Make sure you’re logged into the correct account where you can submit feedback.\n\n2. **Use the Feedback Form**: Look for an option in your account settings or dashboard to provide feedback. This is usually found under \"Feedback,\" \"Contact Us,\" or similar sections.\n\n3. **Email Support**: If there's no direct way to submit feedback through your account, try reaching out directly to their customer support team via email. Include all relevant information about your experience so they can better understand and address your concerns.\n\n4. **Social Media**: Sometimes companies use social media platforms like Facebook or Twitter to gather feedback from customers. Check if they have any public channels where you can leave comments or messages.\n\n5. **Phone Support**: If none of these options work, consider calling their customer service line. They may be able to assist you over the phone.\n\nIf you still can't find a solution, it might be worth contacting their official help desk or visiting their website for more detailed instructions on submitting feedback.",
+            "latency_seconds": 4.137,
+            "generated_words": 190
+        },
+        {
+            "id": "TC-006",
+            "category": "INVOICE",
+            "intent": "get_invoice",
+            "question": "i want assistance getting the bill #37777",
+            "reference_response": "Assuredly! I completely understand your need for assistance in accessing bill #{{Invoice Number}}. Rest assured, I'm here to help you with that. Allow me just a moment to retrieve the needed information. In the meantime, if you have any other questions or concerns, feel free to let me know. I'm at your service.",
+            "generated_response": "I'm sorry, but I don't have access to your specific account information or billing records. To get help with your bill number 37777, you should contact your service provider directly. They can provide you with detailed information about your account, including any outstanding charges or issues related to this particular bill number. If you need further assistance, please let me know how I can assist you in contacting your service provider.",
+            "latency_seconds": 1.569,
+            "generated_words": 71
+        },
+        {
+            "id": "TC-007",
+            "category": "ORDER",
+            "intent": "change_order",
+            "question": "I want help to switch something of order {{Order Number}}",
+            "reference_response": "Thank you for bringing this to our attention! We understand that you need assistance with making a switch in your order, specifically order number {{Order Number}}. We are here to help you resolve this matter. Could you kindly provide more details about the specific item or items you would like to switch? This information will enable us to better assist you in making the necessary changes. Your satisfaction is our priority, and we want to ensure that your order meets your expectations.",
+            "generated_response": "Hello! I'm here to assist with switching an order. Could you please provide me with the Order Number so I can guide you through the process?",
+            "latency_seconds": 0.563,
+            "generated_words": 26
+        },
+        {
+            "id": "TC-008",
+            "category": "PAYMENT",
+            "intent": "check_payment_methods",
+            "question": "where do i see the accepted payment options",
+            "reference_response": "Definitely! I completely understand your need to find where you can see the accepted payment options. To view our available payment options, you can visit our website. Simply navigate to the checkout page, and there you'll find a list of the accepted payment methods.\n\nIf you encounter any difficulties or have further questions about our payment options, please don't hesitate to reach out. We're here to ensure a seamless and pleasant experience for you.",
+            "generated_response": "To view your accepted payment options, please follow these steps:\n\n1. Log in to your account on our website.\n2. Navigate to the \"My Account\" section if it's not already open.\n3. Look for an option labeled \"Payment Methods,\" \"Billing Information,\" or something similar that will allow you to manage your payment methods.\n\nIf you're still having trouble finding this information, feel free to ask me any other questions you might have!",
+            "latency_seconds": 1.65,
+            "generated_words": 72
+        },
+        {
+            "id": "TC-009",
+            "category": "REFUND",
+            "intent": "track_refund",
+            "question": "I cannot see the current status of the refund",
+            "reference_response": "I'm sorry to hear that you're unable to view the current status of your refund. Rest assured, I'm here to assist you in resolving this issue. To better assist you, could you please provide me with your refund reference number or any other details related to your refund? Once I have this information, I'll be able to investigate the matter and provide you with the most up-to-date status.",
+            "generated_response": "Hello! I'm sorry to hear that you're having trouble seeing the current status of your refund. Could you please provide me with more information about which transaction or product you're referring to? This will help me better understand what's going on and assist you in resolving any issues you might be facing.",
+            "latency_seconds": 1.117,
+            "generated_words": 52
+        },
+        {
+            "id": "TC-010",
+            "category": "SHIPPING",
+            "intent": "set_up_shipping_address",
+            "question": "I have to submit my new shipping address, how to do it?",
+            "reference_response": "I get it the importance of submitting your new shipping address promptly. Let me guide you through the process:\n\n1. Begin by logging in to your account on our website.\n2. Once logged in, navigate to the 'My Account' or 'Profile' section.\n3. Look for the 'Shipping Addresses' or similar option.\n4. Click on 'Add New Address' or 'Edit Shipping Addresses'.\n5. Fill in the necessary details for your new shipping address, including street name, city, state, ZIP code, and any other required fields.\n6. Double-check the information you entered to ensure accuracy.\n7. Save the changes to submit your new shipping address.\n\nIf you encounter any issues or have further questions, please don't hesitate to reach out. We're here to help you every step of the way!",
+            "generated_response": "To update your shipping address, please follow these steps:\n\n1. Log in to your account on the website where you made the purchase.\n2. Look for an \"Account Settings\" or \"My Account\" section at the top of the page.\n3. Click on that option to access your account settings.\n4. Navigate through the menu until you find an option related to shipping addresses (often labeled as \"Shipping Address,\" \"Billing Address,\" or similar).\n5. Select the appropriate tab (e.g., \"Edit Shipping Address\").\n6. Enter your new shipping address information carefully, including street name, apartment number if applicable, city, state/province, country, and postal code.\n7. Save your changes by clicking the \"Save Changes\" button.\n\nIf you're still unsure about any step, feel free to ask me more questions!",
+            "latency_seconds": 3.102,
+            "generated_words": 126
+        },
+        {
+            "id": "TC-011",
+            "category": "SUBSCRIPTION",
+            "intent": "newsletter_subscription",
+            "question": "tell me about subscribing to your newsletter",
+            "reference_response": "For sure! I'm thrilled that you're interested in subscribing to our newsletter. Our newsletter is designed to keep you informed about the latest updates, promotions, and valuable insights related to our company. By subscribing, you'll be the first to know about exciting new products, upcoming events, and exclusive offers. It's a great way to stay connected and be part of our community. To subscribe, simply visit our website and navigate to the newsletter section, where you can enter your email address and confirm your subscription. We take your privacy seriously and promise to handle your information with the utmost care. Should you ever wish to unsubscribe or modify your subscription preferences, you can easily do so by clicking on the unsubscribe link provided in every newsletter. Don't miss out on the valuable content and exciting opportunities waiting for you in our newsletter. Subscribe today and embark on a journey of knowledge and discovery!",
+            "generated_response": "Hello! I'm sorry, but as an AI language model, I don't actually have a physical presence or a newsletter subscription service. However, if you're interested in learning more about how we can assist with customer support, please let me know what kind of assistance you need, and I'll be happy to help guide you through it.",
+            "latency_seconds": 1.266,
+            "generated_words": 56
+        }
+    ]
+}

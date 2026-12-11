@@ -70,3 +70,6 @@ isort
 
 ## Application
 streamlit
+
+sacrebleu
+rouge-score

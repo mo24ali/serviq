@@ -1,0 +1,37 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "lora_config": {
+        "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+        "r": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+        ],
+        "bias": "none",
+        "task_type": "CAUSAL_LM",
+        "init_lora_weights": true
+    },
+    "parameter_statistics": {
+        "total_parameters": 1545893376,
+        "trainable_parameters": 2179072,
+        "frozen_parameters": 1543714304,
+        "trainable_percentage": 0.1409587513492263,
+        "target_module_matches": {
+            "q_proj": 28,
+            "k_proj": 28,
+            "v_proj": 28,
+            "o_proj": 28
+        }
+    },
+    "verification": {
+        "target_modules_exist": true,
+        "base_model_frozen": true,
+        "lora_parameters_trainable": true,
+        "lora_A_initialized": true,
+        "lora_B_initialized_to_zero": true
+    }
+}

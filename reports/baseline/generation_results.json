@@ -1,0 +1,37 @@
+[
+    {
+        "id": "TC-01",
+        "category": "ORDER",
+        "question": "I want to cancel my order. How can I do that?",
+        "response": "To cancel your order, please follow these steps:\n\n1. Log in to the platform where you placed the order.\n2. Look for an option labeled \"Order History\" or \"My Orders.\"\n3. Find the specific order you wish to cancel and click on it.\n4. In most cases, there will be a section allowing you to cancel the order by clicking \"Cancel Order,\" \"Return,\" or similar terms.\n5. If prompted, enter any required cancellation reasons or provide additional information as requested.\n\nOnce you've completed the process, your order should be canceled. If you encounter any issues, feel free to contact our support team for assistance.",
+        "latency_seconds": 3.904
+    },
+    {
+        "id": "TC-02",
+        "category": "REFUND",
+        "question": "I received a damaged product. Can I get a refund?",
+        "response": "Hello! Thank you for reaching out about your damaged product. Unfortunately, as an AI language model, I don't have access to information regarding specific products or company policies directly related to your situation. However, if you purchased the product through our platform, we can assist with handling any issues that may arise.\n\nTo ensure a smooth resolution:\n\n1. **Contact Us**: Reach out to our customer service team by clicking on \"Help\" in the app menu.\n2. **Provide Details**: Share all relevant details such as the date of purchase, the name of the product, and describe the damage clearly.\n3. **Follow Instructions**: Our representatives will guide you through the process, which might involve checking inventory availability or processing a return.\n\nPlease follow these steps, and they should help resolve the issue efficiently.",
+        "latency_seconds": 2.98
+    },
+    {
+        "id": "TC-03",
+        "category": "DELIVERY",
+        "question": "My package is delayed. Where is my order?",
+        "response": "I'm sorry to hear that your package has been delayed. To help us locate your order, could you please provide me with the following information:\n\n1. Your order number (if available)\n2. The name of the store where you placed the order\n3. The shipping address from which you received the email notification about the delay\n\nOnce I have this information, I can assist you in tracking the status of your order more accurately.",
+        "latency_seconds": 1.643
+    },
+    {
+        "id": "TC-04",
+        "category": "PAYMENT",
+        "question": "My payment failed but money was deducted. What should I do?",
+        "response": "If your payment failed but the funds were already deducted from your account, there are several steps you can take:\n\n1. **Check Your Account**: Log in to your financial institution's website or app to verify that no unauthorized transactions have been made.\n\n2. **Contact Bank/Financial Institution**: Reach out directly to your bank or financial institution’s customer service. They can help investigate why the transaction was declined and guide you on how to resolve it.\n\n3. **Report Fraud**: If you suspect fraud, report it immediately through their reporting system. Many institutions offer this option online.\n\n4. **Review Transaction History**: Look at your recent transactions for any signs of unusual activity. This could include missing payments or charges not related to your usual purchases.\n\n5. **Set Up Alerts**: Consider setting up alerts for",
+        "latency_seconds": 2.988
+    },
+    {
+        "id": "TC-05",
+        "category": "ACCOUNT",
+        "question": "I cannot access my account because I forgot my password.",
+        "response": "If you're unable to access your account due to forgetting your password, it's important that you try the following steps before seeking assistance from Customer Support:\n\n1. **Try Recovery Email**: If you have an email address associated with your account, check for a recovery email sent by the service provider.\n\n2. **Check Your Inboxes**: Sometimes, passwords might be saved in web browsers or emails, so review your recent messages and browsing history.\n\n3. **Use Social Media Logins**: If you use social media platforms like Facebook, Twitter, etc., log in there and attempt to reset your password through their sign-in process.\n\n4. **Contact Service Provider Directly**: If none of these methods work, contact the service provider directly via phone or online support portal. They can guide you on how to",
+        "latency_seconds": 2.991
+    }
+]

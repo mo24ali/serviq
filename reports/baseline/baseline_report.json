@@ -1,0 +1,18 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "architecture": "qwen2",
+    "parameters": 1543714304,
+    "precision": "torch.float16",
+    "device": "cuda:0",
+    "model_loading_time_seconds": 503.0,
+    "tokenizer_loading_time_seconds": 1.25,
+    "number_of_test_cases": 5,
+    "average_latency_seconds": 2.901,
+    "minimum_latency_seconds": 1.643,
+    "maximum_latency_seconds": 3.904,
+    "gpu_memory": {
+        "allocated_gb": 2.88,
+        "reserved_gb": 2.94,
+        "max_allocated_gb": 2.9
+    }
+}

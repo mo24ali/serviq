@@ -1,0 +1,36 @@
+{
+    "experiment": "Pretrained Qwen Baseline Evaluation",
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "dataset": "Bitext Customer Support",
+    "evaluation_split": "test",
+    "number_of_test_cases": 11,
+    "generation_config": {
+        "max_new_tokens": 256,
+        "temperature": 0.7,
+        "top_p": 0.9,
+        "do_sample": false
+    },
+    "performance": {
+        "average_latency_seconds": 1.849,
+        "minimum_latency_seconds": 0.563,
+        "maximum_latency_seconds": 4.137,
+        "gpu_memory": {
+            "allocated_gb": 2.88,
+            "reserved_gb": 2.94,
+            "max_allocated_gb": 2.89
+        }
+    },
+    "text_metrics": {
+        "bleu": 7.4987,
+        "rouge1": 0.3757,
+        "rouge2": 0.1164,
+        "rougeL": 0.2211
+    },
+    "limitations": [
+        "Some responses are generic and lack specific guidance.",
+        "Some answers contain irrelevant recommendations.",
+        "Some responses may be incomplete due to generation limits.",
+        "The model may request unnecessary personal information.",
+        "Lexical similarity metrics do not directly measure factual correctness."
+    ]
+}
