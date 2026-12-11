@@ -1,92 +1,95 @@
 
-# =========================
+# ==========================================
 # Python
-# =========================
+# ==========================================
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
 *.so
+.Python
 *.egg-info/
 dist/
 build/
-.eggs/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# =========================
-# Environment & secrets
-# =========================
+# ==========================================
+# IDE and OS
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+secrets/
+credentials/
 
-# =========================
-# Jupyter Notebooks
-# =========================
-.ipynb_checkpoints/
+# ==========================================
+# Hugging Face cache
+# ==========================================
+.cache/
+hub/
+models--*/
 
-# =========================
-# Dataset
-# =========================
-data/raw/*
-data/interim/*
-data/processed/*
-!data/raw/.gitkeep
-!data/interim/.gitkeep
-!data/processed/.gitkeep
+# ==========================================
+# Dataset policy
+# ==========================================
 
-# =========================
-# Model checkpoints
-# =========================
-artifacts/adapters/*
-artifacts/checkpoints/
-artifacts/models/
+# Ignore raw and interim data by default
+data/raw/
+data/interim/
+
+# Allow processed datasets required for training
+!data/processed/
+!data/processed/bitext_conversations/
+!data/processed/bitext_tokenized/
+
+# Include all files inside the prepared datasets
+!data/processed/bitext_conversations/**
+!data/processed/bitext_tokenized/**
+
+# Keep other processed datasets ignored
+data/processed/evaluation/
+
+# ==========================================
+# Model weights and checkpoints
+# ==========================================
+artifacts/
+checkpoints/
 *.safetensors
-*.ckpt
 *.pt
 *.pth
-*.bin
+*.ckpt
+*.onnx
 
-# Keep artifact directories
-!artifacts/adapters/lora/.gitkeep
-!artifacts/adapters/qlora/.gitkeep
-
-# =========================
-# Training & experiments
-# =========================
-runs/
+# ==========================================
+# Logs and temporary files
+# ==========================================
 logs/
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# Experiment outputs
+# ==========================================
 wandb/
 mlruns/
 tensorboard/
-lightning_logs/
-*.log
-
-# =========================
-# Evaluation outputs
-# =========================
-artifacts/evaluation/*
-artifacts/benchmarks/*
-!artifacts/evaluation/.gitkeep
-!artifacts/benchmarks/.gitkeep
-
-# =========================
-# Cache
-# =========================
-.cache/
-.cache/huggingface/
-.cache/torch/
-.cache/pip/
-*.tmp
-
-# =========================
-# IDE & OS
-# =========================
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
