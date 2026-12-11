@@ -10,13 +10,18 @@ gradient_accumulation_steps: 8
 # Optimization
 learning_rate: 0.0002
 weight_decay: 0.01
-warmup_ratio: 0.03
+warmup_steps: 161
 lr_scheduler_type: "cosine"
 optim: "adamw_torch"
 
 # Training stability
 max_grad_norm: 0.3
 gradient_checkpointing: true
+
+# Sequence and loss
+max_length: 576
+completion_only_loss: true
+packing: false
 
 # Precision
 fp16: true
@@ -25,6 +30,7 @@ bf16: false
 # Evaluation and checkpointing
 eval_strategy: "epoch"
 save_strategy: "epoch"
+logging_strategy: "steps"
 logging_steps: 10
 save_total_limit: 2
 
@@ -32,8 +38,5 @@ save_total_limit: 2
 seed: 42
 
 # Output
-output_dir: "artifacts/checkpoints"
-logging_dir: "artifacts/logs"
-
-# Experiment tracking
+output_dir: "artifacts/lora_full"
 report_to: "none"
