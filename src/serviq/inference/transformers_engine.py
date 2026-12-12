@@ -39,6 +39,7 @@ def generate_response(
     temperature=0.7,
     top_p=0.9,
     do_sample=True,
+    repetition_penalty=1.0,
 ):
     """Generate a response from a conversational message list."""
 
@@ -56,6 +57,7 @@ def generate_response(
     generation_config = {
         "max_new_tokens": max_new_tokens,
         "pad_token_id": tokenizer.eos_token_id,
+        "repetition_penalty": repetition_penalty,
     }
 
     if do_sample:

@@ -46,12 +46,14 @@ CONFIG_SCHEMAS = {
     },
 
     "lora_config": {
+        "model_name": str,
         "r": int,
         "lora_alpha": int,
         "lora_dropout": (int, float),
         "target_modules": list,
         "bias": str,
         "task_type": str,
+        "init_lora_weights": bool,
     },
 
     "qlora_config": {
@@ -61,6 +63,15 @@ CONFIG_SCHEMAS = {
         "bnb_4bit_compute_dtype": str,
         "prepare_model_for_kbit_training": bool,
         "gradient_checkpointing": bool,
+        "model_name": str,
+        "r": int,
+        "lora_alpha": int,
+        "lora_dropout": (int, float),
+        "target_modules": list,
+        "bias": str,
+        "task_type": str,
+        "init_lora_weights": bool,
+        "device_map": str,
     },
 
     "training_config": {
@@ -70,20 +81,23 @@ CONFIG_SCHEMAS = {
         "gradient_accumulation_steps": int,
         "learning_rate": (int, float),
         "weight_decay": (int, float),
-        "warmup_ratio": (int, float),
+        "warmup_steps": (int, float),
         "lr_scheduler_type": str,
         "optim": str,
         "max_grad_norm": (int, float),
         "gradient_checkpointing": bool,
+        "max_length": int,
+        "completion_only_loss": bool,
+        "packing": bool,
         "fp16": bool,
         "bf16": bool,
         "eval_strategy": str,
         "save_strategy": str,
+        "logging_strategy": str,
         "logging_steps": int,
         "save_total_limit": int,
         "seed": int,
         "output_dir": str,
-        "logging_dir": str,
         "report_to": str,
     },
 
@@ -254,6 +268,15 @@ def _validate_specific(
                 "[qlora_config] Unsupported compute dtype."
             )
 
+        if config["r"] <= 0 or config["lora_alpha"] <= 0:
+            raise ValueError("[qlora_config] LoRA rank and alpha must be positive.")
+
+        if not 0 <= config["lora_dropout"] < 1:
+            raise ValueError("[qlora_config] lora_dropout must be in [0, 1).")
+
+        if not config["load_in_4bit"] or not config["target_modules"]:
+            raise ValueError("[qlora_config] 4-bit loading and target modules are required.")
+
     elif name == "training_config":
 
         positive_fields = (
@@ -273,9 +296,9 @@ def _validate_specific(
                     f"[training_config] '{field}' must be positive."
                 )
 
-        if not 0 <= config["warmup_ratio"] < 1:
+        if config["warmup_steps"] < 0:
             raise ValueError(
-                "[training_config] warmup_ratio must be in [0, 1)."
+                "[training_config] warmup_steps cannot be negative."
             )
 
         if config["weight_decay"] < 0:
