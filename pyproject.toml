@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serviq"
+version = "0.1.0"
+description = "E-commerce customer support chatbot research project"
+requires-python = ">=3.10"
+dependencies = ["torch", "transformers", "accelerate", "safetensors", "huggingface_hub", "datasets", "peft", "pandas", "numpy", "pyyaml", "fastapi", "pydantic", "requests", "sacrebleu", "rouge-score"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -45,7 +45,7 @@ psutil
 ### Inference requirements
 
 
-vllm
+# Install vLLM separately using the wheel matching the host CUDA/PyTorch build.
 fastapi
 uvicorn[standard]
 pydantic
