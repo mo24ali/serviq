@@ -20,3 +20,7 @@ timeout: 120
 use_adapter: true
 adapter_type: "lora"
 adapter_path: "artifacts/adapters/lora"
+adapter_repo_id: "Moussa-Mohammed/qwen2.5-1.5b-customer-support-lora"
+base_model_id: "Qwen/Qwen2.5-1.5B-Instruct"
+tokenizer_id: "Qwen/Qwen2.5-1.5B-Instruct"
+vllm_api_url: "http://localhost:8000/v1/chat/completions"

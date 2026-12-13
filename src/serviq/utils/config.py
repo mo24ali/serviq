@@ -111,6 +111,8 @@ CONFIG_SCHEMAS = {
         "human_evaluation_samples": int,
         "enable_hallucination_analysis": bool,
         "output_dir": str,
+        "dataset_path": str,
+        "artifact_origin": str,
     },
 
     "inference_config": {
@@ -126,6 +128,10 @@ CONFIG_SCHEMAS = {
         "use_adapter": bool,
         "adapter_type": str,
         "adapter_path": str,
+        "adapter_repo_id": str,
+        "base_model_id": str,
+        "tokenizer_id": str,
+        "vllm_api_url": str,
     },
 }
 

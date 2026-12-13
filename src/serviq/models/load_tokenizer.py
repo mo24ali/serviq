@@ -7,7 +7,7 @@ def load_tokenizer(model_config=None):
     """Load the configured tokenizer and apply project padding settings."""
     config = model_config or load_config("model_config")
     tokenizer = AutoTokenizer.from_pretrained(
-        config["tokenizer_id"],
+        config.get("inference_tokenizer_id", config["tokenizer_id"]),
         trust_remote_code=config["trust_remote_code"],
     )
     tokenizer.padding_side = config["padding_side"]
