@@ -1,0 +1,57 @@
+{
+  "project_name": "Serviq",
+  "audit_date": "2026-12-13",
+  "overall_completion_percentage": 61.0,
+  "completion_calculation": {
+    "total_requirements": 109,
+    "done": 44,
+    "partially_done": 45,
+    "not_started": 11,
+    "not_verified": 9,
+    "blocked": 0,
+    "weighted_points": 66.5,
+    "formula": "(done + 0.5 * partially_done) / total_requirements * 100",
+    "interpretation": "Implementation-progress estimate; not a measure of model quality."
+  },
+  "epic_statuses": [
+    {"epic": "EPIC 1 — Dataset Exploration and NLP Preprocessing", "requirements": 14, "done": 13, "partially_done": 1, "not_started": 0, "not_verified": 0, "completion_percentage": 96.4, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 2 — Transformers and Base Model Preparation", "requirements": 16, "done": 12, "partially_done": 3, "not_started": 1, "not_verified": 0, "completion_percentage": 84.4, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 3 — LoRA Fine-Tuning", "requirements": 12, "done": 4, "partially_done": 6, "not_started": 1, "not_verified": 1, "completion_percentage": 58.3, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 4 — QLoRA and Model Evaluation", "requirements": 26, "done": 2, "partially_done": 15, "not_started": 7, "not_verified": 2, "completion_percentage": 36.5, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 5 — vLLM Inference Optimization", "requirements": 12, "done": 3, "partially_done": 5, "not_started": 1, "not_verified": 3, "completion_percentage": 45.8, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 6 — Streamlit Application", "requirements": 8, "done": 4, "partially_done": 3, "not_started": 0, "not_verified": 1, "completion_percentage": 68.8, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 7 — Docker and Deployment", "requirements": 10, "done": 1, "partially_done": 7, "not_started": 0, "not_verified": 2, "completion_percentage": 45.0, "status": "PARTIALLY DONE"},
+    {"epic": "EPIC 8 — Testing, Documentation, and Delivery", "requirements": 11, "done": 5, "partially_done": 5, "not_started": 1, "not_verified": 0, "completion_percentage": 68.2, "status": "PARTIALLY DONE"}
+  ],
+  "requirement_statuses_file": "REQUIREMENTS_TRACEABILITY.csv",
+  "requirement_statuses": {"DONE": 44, "PARTIALLY DONE": 45, "NOT STARTED": 11, "NOT VERIFIED": 9, "BLOCKED": 0},
+  "evidence_summary": {
+    "lightweight_tests": "29 passed, 1 skipped, 1 existing Transformers deprecation warning",
+    "configuration_validation": "All seven YAML configurations load in the passing test suite",
+    "python_syntax": "compileall passed for src, app, scripts and tests",
+    "notebook_validation": "All notebook files parse as JSON; executed notebooks are 01, 02 and 05. Notebooks 03, 04, 06, 07, 08 and 09 have no executed code cells.",
+    "dataset": "Raw Hugging Face DatasetDict present at data/raw/bitext with metadata for 26,872 rows; processed train/validation/test artifacts and reports are present.",
+    "baseline": "Base Qwen result retained for 11 test cases: BLEU 7.4987; ROUGE-1 0.3757; ROUGE-2 0.1164; ROUGE-L 0.2211; mean latency 1.849 seconds; peak allocated GPU 2.89 GB.",
+    "training": "Only a smoke run is evidenced: global_step 20 and epoch 0.625 with smoke adapter. No full LoRA or QLoRA experiment_report.json exists.",
+    "downloaded_artifacts": "External LoRA and QLoRA adapters (each 73,911,112-byte safetensors file) and a 986,048,128-byte GGUF are present. They are not evidence of local Serviq training.",
+    "runtime": "Torch 2.10.0+cu128 reports CUDA unavailable in this audit environment. vLLM 0.19.1 imports but serving was not tested.",
+    "docker": "Docker CLI is installed; Compose configuration validation stops because deployment/docker-compose.yml references missing .env. No image build or container run was performed.",
+    "reports": "No reports/evaluation results or artifacts/benchmarks outputs are present."
+  },
+  "blockers": [
+    "No CUDA GPU is available in the audited environment; QLoRA and full model runtime could not be executed.",
+    "The only checked-in training run is a smoke run of 20 steps / 0.625 epoch, not the configured 10 epochs.",
+    "The downloaded LoRA adapter metadata names an Unsloth base; its upstream README also identifies a 4-bit Unsloth base. The app default loads the standard Qwen base, and that pairing has not been verified.",
+    "The downloaded QLoRA adapter names unsloth/Qwen2.5-1.5B-Instruct-unsloth-bnb-4bit; exact upstream quantization and runtime compatibility need GPU verification.",
+    "No matched three-model evaluation, BERTScore output, completed human rubric, or model-selection report exists.",
+    "vLLM imports at version 0.19.1 but no compatible CUDA serving run or true streamed TTFT measurement is evidenced.",
+    "Docker Compose references a missing .env file; the image and service have not been built or run."
+  ],
+  "next_recommended_tasks": [
+    "Verify downloaded adapters against their exact upstream base/quantization metadata and run adapter-backed smoke inference on supported hardware.",
+    "Run complete 10-epoch LoRA and QLoRA experiments on a suitable CUDA environment and retain complete reports/checkpoints.",
+    "Run matched held-out base/LoRA/QLoRA evaluation with BLEU, ROUGE, BERTScore and blinded human/factuality ratings.",
+    "Validate vLLM serving and matched Transformers/vLLM latency, true TTFT, throughput and GPU-memory benchmarks.",
+    "Create the Compose environment file, build/run Docker, and verify Streamlit/API health and a chat request."
+  ]
+}

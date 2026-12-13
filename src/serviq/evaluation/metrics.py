@@ -67,3 +67,14 @@ def calculate_text_metrics(references, predictions):
             sum(rouge_scores["rougeL"]) / len(references), 4
         ),
     }
+
+
+def calculate_bertscore(references, predictions, model_type="roberta-large", device=None):
+    """Compute optional semantic F1; imports the heavy dependency only on demand."""
+    if len(references) != len(predictions) or not references:
+        raise ValueError("References and predictions must be non-empty and equally sized")
+    from bert_score import score
+    _, _, f1 = score(predictions, references, model_type=model_type, device=device,
+                     verbose=False, rescale_with_baseline=False)
+    return {"bertscore_f1": round(float(f1.mean()), 4),
+            "model_type": model_type, "examples": len(references)}
