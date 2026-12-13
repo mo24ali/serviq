@@ -21,4 +21,6 @@ human_evaluation_samples: 20
 enable_hallucination_analysis: true
 
 # Output
-output_dir: "artifacts/evaluation"
+output_dir: "reports/evaluation"
+dataset_path: "data/processed/bitext_conversations"
+artifact_origin: "downloaded/pretrained artifacts; no local training claimed"
